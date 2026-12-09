@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ec8f2"/>
+      <stop offset="1" stop-color="#1f8a70"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <rect x="90" y="400" width="330" height="22" rx="11" fill="#8d6e63"/>
+  <polygon points="205,330 140,420 175,430 232,352" fill="#1e8449"/>
+  <polygon points="225,345 185,440 215,445 245,360" fill="#e74c3c"/>
+  <line x1="230" y1="395" x2="222" y2="412" stroke="#e67e22" stroke-width="10" stroke-linecap="round"/>
+  <line x1="288" y1="395" x2="296" y2="412" stroke="#e67e22" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="255" cy="285" rx="118" ry="120" fill="#2ecc71"/>
+  <ellipse cx="270" cy="300" rx="68" ry="82" fill="#f9e79f"/>
+  <path d="M160 250 C175 330 230 360 290 350 C250 310 230 270 215 225 Z" fill="#27ae60"/>
+  <circle cx="262" cy="165" r="92" fill="#2ecc71"/>
+  <path d="M160 170 C160 60 364 60 364 170" fill="none" stroke="#2c3e50" stroke-width="16" stroke-linecap="round"/>
+  <rect x="140" y="150" width="40" height="62" rx="16" fill="#e74c3c"/>
+  <rect x="344" y="150" width="40" height="62" rx="16" fill="#e74c3c"/>
+  <path d="M364 212 C372 255 352 262 336 254" fill="none" stroke="#2c3e50" stroke-width="6"/>
+  <circle cx="332" cy="252" r="12" fill="#2c3e50"/>
+  <path d="M276 118 Q300 104 326 118" fill="none" stroke="#1e8449" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="300" cy="150" r="28" fill="#fff"/>
+  <circle cx="307" cy="153" r="13" fill="#1b1b1b"/>
+  <circle cx="312" cy="147" r="4" fill="#fff"/>
+  <circle cx="285" cy="190" r="12" fill="#ff8a80" opacity="0.6"/>
+  <path d="M322 160 Q372 150 380 186 Q384 206 364 204 Q346 200 330 196 Z" fill="#f39c12"/>
+  <path d="M328 192 Q352 200 356 214 Q340 216 326 206 Z" fill="#e67e22"/>
+  <rect x="58" y="58" width="120" height="48" rx="24" fill="#e74c3c"/>
+  <circle cx="84" cy="82" r="9" fill="#fff"/>
+  <text x="102" y="96" font-family="Arial, sans-serif" font-weight="bold" font-size="30" fill="#fff">REC</text>
+  <ellipse cx="420" cy="70" rx="55" ry="30" fill="#fff"/>
+  <polygon points="385,92 375,112 402,98" fill="#fff"/>
+  <text x="420" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#2c3e50">Pio!</text>
+</svg>

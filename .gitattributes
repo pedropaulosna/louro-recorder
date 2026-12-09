@@ -1,0 +1,4 @@
+# louro.sh roda no Android: precisa de fim de linha LF em qualquer sistema
+* text=auto eol=lf
+*.png binary
+*.jar binary

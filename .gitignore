@@ -1,0 +1,19 @@
+# segredos: chave de assinatura, senha e chave da OpenRouter nunca vao para o Git
+keys/
+*.jks
+*.p12
+*.keystore
+*.key
+
+# compilacao e ferramentas baixadas pelo build.sh
+build/
+tools/*.jar
+tools/*.tmp
+
+# versoes antigas guardadas localmente
+*.bak
+
+# gravacoes e transcricoes
+*.wav
+/gravacoes/
+/Louro/
